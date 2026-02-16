@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up Page</title>
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+    <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+</head>
+
+<!-- styling -->
+<style>
+    /* body style */
+    body {
+        background-color: #e6f0ff;
+        font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+        text-align: center;
+    }
+    /* heading style */
+    h1 {
+        color: #003366;
+    }
+    /* form style */
+    form {
+        background-color: white;
+        width: 300px;
+        margin: 50px auto;
+        padding: 20px;
+        border: 2px solid #003366;
+    }
+    /* input field style */
+    input[type="text"],
+    input[type="password"] {
+        width: 90%;
+        padding: 8px;
+        margin: 10px 0;
+        border: 1px solid #003366;
+    }
+    /* button style */
+    .btn-signup {
+        background-color: #003366;
+        color: white;
+        padding: 8px 15px;
+        border: none;
+        cursor: pointer;
+    }
+    /* button hover effect */
+    .btn-signup:hover {
+        background-color: #002244;
+    }
+    /* output div style */
+    #output {
+        color: #003366;
+        margin-top: 15px;
+    }
+</style>
+
+<body>
+    <h1 class="text-center mt-5">Account Creation</h1>
+    <!-- form for user to input their details -->
+    <form>
+        <div class="mb-3">
+            <!-- username input -->
+            <input type="text" id="username" class="form-control" placeholder="username">
+            
+            <br><br>
+
+            <!-- password input -->
+            <input type="password" id="password" class="form-control" placeholder="password">
+        </div>
+
+        <br><br>
+
+        <div class="d-grid">
+            <!-- sign up button -->
+            <input type="button" py-click="create" value="Sign up" class="btn btn-signup">
+        </div>
+    
+    </form>
+
+        <!-- output div -->
+        <div id="output" class="mt-3 text-center"></div>
+
+        <!-- connects html to main.py -->
+    <script type="py" src="main.py"></script>
+</body>
+</html>
